@@ -1,0 +1,14 @@
+# Puzzle inputs (Advent of Code asks that these not be shared publicly)
+*input*.txt
+
+# Compiled binaries
+/day*
+!/day*.go
+*.exe
+*.test
+*.out
+
+# OS / editor files
+.DS_Store
+.vscode/
+.idea/

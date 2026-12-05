@@ -1,9 +1,9 @@
 # Puzzle inputs (Advent of Code asks that these not be shared publicly)
 *input*.txt
 
-# Compiled binaries (go build dayN.go -> dayN)
-day[0-9]
-day[0-9][0-9]
+# Compiled binaries (go build in dayN/ -> dayN/dayN)
+**/day[0-9]/day[0-9]
+**/day[0-9][0-9]/day[0-9][0-9]
 *.exe
 *.test
 *.out

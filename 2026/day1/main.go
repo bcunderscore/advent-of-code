@@ -8,9 +8,9 @@ import (
 	"strings"
 )
 
-func getInput() []string {
+func getInput(filename string) []string {
 	// read the input file
-	input, err := os.ReadFile("day1input.txt")
+	input, err := os.ReadFile(filename)
 	if err != nil {
 		log.Fatal(err)
 	}
@@ -78,7 +78,7 @@ func getBottomThreeProduct(input []string) int {
 }
 
 func main() {
-	input := getInput()
+	input := getInput("input.txt")
 	topResult := getTopThreeProduct(input)
 	fmt.Println("topResult:", topResult)
 	bottomResult := getBottomThreeProduct(input)
